@@ -7,7 +7,16 @@
     "url": "https://github.com/wakeywakey3233/release/releases/download/ldcandy-1.16.32-ld.9/LDCandy.exe",
     "notes": "LD Candy 1.16.32-ld.9: rejoins after a lost connection, moves to small servers, buys a Halloween box at every 600 candies (candies only), HARVEST pings in the old script's form with the candies spent first, the inventory look, the map vote (off by default), the camera kept at the right distance, fewer real candies given up as gone."
   },
-  "candidate": null,
+  "candidate": {
+    "version": "1.16.32-ld.80",
+    "sha256": "389fc8c28b0667a9143f69e464dbd09412e5921c96a041c0e9b8cc7e189b8648",
+    "size": 8549888,
+    "url": "https://github.com/wakeywakey3233/release/releases/download/ldcandy-1.16.32-ld.80/LDCandy.exe",
+    "notes": "LD Candy 1.16.32-ld.80 (trial on one PC): sees and collects MM2's gold coins.",
+    "pcs": [
+      "PC 54"
+    ]
+  },
   "revoked": [],
-  "minOCGuard": "1.18.0"
+  "minOCGuard": "1.18.81"
 }
